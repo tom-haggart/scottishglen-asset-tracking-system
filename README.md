@@ -22,7 +22,7 @@ Open the .env file and fill in the database host, user, password and database na
 
 ## Database
 
-Run schema.sql in SQL Server Management Studio to create the tables.
+Run schema.sql first, then update_schema_part3.sql in SQL Server Management Studio to create the tables.
 
 ## Running the app
 
